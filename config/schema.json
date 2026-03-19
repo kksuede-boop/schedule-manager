@@ -1,0 +1,54 @@
+{
+  "base": {
+    "baseId": "YQBnd5ExVEjea40qC0kb2nbjJyeZqMmz",
+    "name": "日程管理",
+    "url": "https://docs.dingtalk.com/i/nodes/YQBnd5ExVEjea40qC0kb2nbjJyeZqMmz"
+  },
+  "tables": {
+    "schedule": {
+      "name": "日程",
+      "tableId": "7LmXzxq",
+      "fields": {
+        "title": { "fieldId": "p171jmF", "type": "text", "name": "日程标题" },
+        "date": { "fieldId": "PrULNKY", "type": "date", "name": "日期" },
+        "timePeriod": {
+          "fieldId": "Kp1nV7J",
+          "type": "singleSelect",
+          "name": "时间段",
+          "options": ["上午", "下午", "全天", "具体时间"]
+        },
+        "startTime": { "fieldId": "yYNy1If", "type": "text", "name": "开始时间" },
+        "endTime": { "fieldId": "bq06x8S", "type": "text", "name": "结束时间" },
+        "type": {
+          "fieldId": "E93elLX",
+          "type": "singleSelect",
+          "name": "类型",
+          "options": ["会议", "任务", "提醒", "出差", "个人", "其他"]
+        },
+        "priority": {
+          "fieldId": "6suDW6I",
+          "type": "singleSelect",
+          "name": "优先级",
+          "options": ["高", "中", "低"]
+        },
+        "status": {
+          "fieldId": "80PTLE9",
+          "type": "singleSelect",
+          "name": "状态",
+          "options": ["待办", "进行中", "已完成", "已取消"]
+        },
+        "location": { "fieldId": "FGxtOy3", "type": "text", "name": "地点" },
+        "participants": { "fieldId": "KFItkoC", "type": "text", "name": "关联人" },
+        "repeatRule": {
+          "fieldId": "nRbFqex",
+          "type": "singleSelect",
+          "name": "重复规则",
+          "options": ["不重复", "每天", "每工作日", "每周", "每月"]
+        },
+        "repeatEndDate": { "fieldId": "jQn1iME", "type": "date", "name": "重复截止日期" },
+        "creator": { "fieldId": "qenJ68l", "type": "text", "name": "创建人" },
+        "remark": { "fieldId": "8ecSpwr", "type": "text", "name": "备注" }
+      }
+    }
+  }
+}
